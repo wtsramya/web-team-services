@@ -4,6 +4,7 @@ import {
   Space_Grotesk,
   JetBrains_Mono,
 } from "next/font/google";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 import "./globals.css";
 
 const plusJakarta = Plus_Jakarta_Sans({
@@ -66,6 +67,7 @@ export default function RootLayout({
     >
       <body className="font-sans antialiased selection:bg-cyan-400/30 selection:text-white">
         {children}
+        <SpeedInsights />
       </body>
     </html>
   );
